@@ -1,1 +1,0 @@
-SVG section for mdn.
