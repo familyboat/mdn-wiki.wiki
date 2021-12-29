@@ -14,7 +14,7 @@ SVG图片及其相关行为在[XML](https://developer.mozilla.org/en-US/docs/Web
 
 自从1999年起，SVG由[World Wide Web Consortium (W3C)](https://www.w3.org/)开发。
 
-另请参见，[SVG教程](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial).
+另请参见，[SVG教程](https://github.com/familyboat/mdn-wiki/wiki/SVG%E6%95%99%E7%A8%8B).
 
 ### 文档
 
