@@ -18,19 +18,19 @@ SVG图片及其相关行为在[XML](https://developer.mozilla.org/en-US/docs/Web
 
 ### 文档
 
-#### SVG元素参考
+#### [SVG元素参考](https://developer.mozilla.org/en-US/docs/Web/SVG/Element)
 
 该文档介绍SVG元素的详情。
 
-#### SVG属性参考
+#### [SVG属性参考](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute)
 
 该文档介绍SVG属性的详情。
 
-#### SVG Dom接口参考
+#### [SVG Dom接口参考](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model#svg_interfaces)
 
 该文档介绍SVG DOM API的详情，用于Javascript的交互。
 
-#### 在Html中应用SVG效果
+#### [在Html中应用SVG效果](https://developer.mozilla.org/en-US/docs/Web/SVG/Applying_SVG_effects_to_HTML_content)
 
 SVG能够和[HTML](https://developer.mozilla.org/en-US/docs/Glossary/HTML)、[CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)、[Javascript](https://developer.mozilla.org/en-US/docs/Glossary/JavaScript)协同。使用SVG[增强常规HTML页面或者web应用](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/SVG_In_HTML_Introduction)。
 
