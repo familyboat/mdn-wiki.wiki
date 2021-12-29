@@ -16,10 +16,34 @@ SVG图片及其相关行为在[XML](https://developer.mozilla.org/en-US/docs/Web
 
 另请参见，[SVG教程](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial).
 
-### SVG元素参考
+### 文档
 
-### SVG属性参考
+#### SVG元素参考
 
-### SVG Dom接口参考
+该文档介绍SVG元素的详情。
 
-### 在Html中应用SVG效果
+#### SVG属性参考
+
+该文档介绍SVG属性的详情。
+
+#### SVG Dom接口参考
+
+该文档介绍SVG DOM API的详情，用于Javascript的交互。
+
+#### 在Html中应用SVG效果
+
+SVG能够和[HTML](https://developer.mozilla.org/en-US/docs/Glossary/HTML)、[CSS](https://developer.mozilla.org/en-US/docs/Glossary/CSS)、[Javascript](https://developer.mozilla.org/en-US/docs/Glossary/JavaScript)协同。使用SVG[增强常规HTML页面或者web应用](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/SVG_In_HTML_Introduction)。
+
+### 工具
+
+[SVG测试套件](https://github.com/w3c/svgwg/wiki/Testing)；
+
+[标记语言校验器](https://validator.w3.org/#validate_by_input)。
+
+### 范例
+
+[SVG编写指南](https://jwatt.org/svg/authoring/)；
+[SVG图片](https://developer.mozilla.org/en-US/docs/Web/SVG/SVG_as_an_Image)；
+[SVG动画（使用SMIL实现）](https://developer.mozilla.org/en-US/docs/Web/SVG/SVG_animation_with_SMIL)；
+[SVG艺术画廊](https://plurib.us/1shot/2007/svg_gallery/)；
+[D3（使用HTML、SVG、CSS可视化数据的Javascript库）](https://d3js.org/)。
